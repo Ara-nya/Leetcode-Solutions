@@ -16,9 +16,7 @@ class Solution:
             return
 
         combin.append(arr[idx])
-        # single
-        # self.getAllCombinations(arr, idx + 1, tar - arr[idx], ans, combin)
-        # multiple
+        #include
         self.getAllCombinations(arr, idx, tar - arr[idx], ans, combin)
         combin.pop()
         #exclude
